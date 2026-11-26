@@ -86,7 +86,7 @@ A collaborative project management platform featuring task boards, calendars and
 ## Experience
 
 **Software Engineer — Liquify Solutions**  
-`January 2025 – May 2026 · Internship & Full-time`
+`January 2025 – Present · Internship & Full-time`
 
 - Built enterprise applications using Java, Kotlin, Spring Boot and React.
 - Designed REST APIs, business logic and database integrations.
