@@ -1,75 +1,233 @@
-📝 ***Feel free to contact me. I am always here ...*** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  [![Github](https://img.shields.io/github/followers/Omi-Patel?label=Follow%20Me&style=social)](https://github.com/Omi-Patel)
-<br>
-<br>
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Om+Patel!;" />
-</h1>
+<div align="center">
 
-<p align='center'>| Web Developer | Full-Stack JavaScript | MERN-Stack | NextJS | Java | DSA </p>
+<!-- HEADER -->
 
-<p align='center'> 📫 As someone who is always passionate for learning more about tech and life💻. I love to develop web scripts static websites and ever since been a self taught software developer also unstopped learner. I have evolved into a Full Stack Javascript career path, and loves working with cutting edge tools and technologies🚀.</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Om%20Patel&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Product%20Builder&descAlignY=62&descSize=16" width="100%" />
 
-<p align='center'>Programmer specialized in <strong>Web Development</strong> using multiple tools, frameworks and libraries both in Frontend and Backend. I pay a lot of attention to detail to generate best products.</p>
+### Think. Build. Ship.
 
-<hr>
+Building scalable software, developer tools and digital products.
 
-<img src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif" alt="GIF" align="right" width="390px">
+<br/>
 
-<h3>💫 About Me :</h3>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ompatel.basecase.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ompatel7113/)
+[![X](https://img.shields.io/badge/Twitter-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/om_patel07)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:omipatel7113@gmail.com)
 
+![Profile Views](https://komarev.com/ghpvc/?username=Omi-Patel&style=flat-square&color=1f6feb&label=Profile+Views)
+[![GitHub Followers](https://img.shields.io/github/followers/Omi-Patel?style=flat-square&color=1f6feb&label=Followers)](https://github.com/Omi-Patel?tab=followers)
 
-🎓Currently, I am pursuing Bachelor's in Information Technology.<br>✨A Passionate 💻 Web Developer and Code Enthusiast 💜 from India.<br>
-🔭 I’m currently working on Java Backend Development<br>🌱 I’m currently learning Micro-Services<br>     👨‍💻 All of my links are available at : https://linktr.ee/Om_Patel_07 <br>
-📫 How to reach me : omipatel7113@gmail.com 
+</div>
 
+<br/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/omipatel_7113) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ompatel7113/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/om_patel07) 
+## 01 — About Me
 
- <hr/>
+I'm a **Software Engineer and Independent Product Builder**
+from India, passionate about creating software that solves
+real-world problems.
 
+I have professional experience building enterprise applications,
+scalable REST APIs, microservices and modern web applications.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+Beyond my professional work, I enjoy experimenting with ideas,
+building developer tools and launching digital products.
 
+```typescript
+const developer = {
+  name: "Om Patel",
+  location: "India",
+  education: "B.E. in Information Technology, 2025",
+  role: "Software Engineer",
+  interests: [
+    "Full-Stack Engineering",
+    "System Design",
+    "Developer Tools",
+    "SaaS Products"
+  ],
+  philosophy: "Learn continuously. Build intentionally.",
+  availableForWork: true
+};
+```
 
-## 🌍 **Deployment platforms:**<br>
+<br/>
 
- ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+## 02 — Selected Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+A collection of products I've designed, developed and shipped.
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br>
+### postER
 
-# 📊 GitHub Stats:
-<!-- ![](https://github-readme-stats-sigma-five.vercel.app/api?username=Omi-Patel&theme=solarized-dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Omi-Patel&theme=solarized-dark&hide_border=true)<br/>  -->
+**AI-powered social media content platform**
 
-![](https://github-readme-stats.vercel.app/api?username=Omi-Patel&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Omi-Patel&theme=github_dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Omi-Patel&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+Generate professional social media posts using AI,
+custom templates and automated content workflows.
 
+`Node.js` `MongoDB` `Puppeteer` `AI`
 
+[Explore postER ↗](https://poster.basecase.site)
 
+</td>
+<td width="50%" valign="top">
 
-<!-- [![Omi-Patel's GitHub | Stats](https://stats.quine.sh/Omi-Patel/github?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=Omi-Patel)
-<br>
-<br>
-[![Omi-Patel's GitHub | Languages Over Time](https://stats.quine.sh/Omi-Patel/languages-over-time?theme=dark)](https://quine.sh?utm_source=widgets&utm_campaign=Omi-Patel) -->
+### retroUI
 
-<!-- ![](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Omi-Patel&theme=solarized-dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)  -->
+**Retro-inspired UI component library**
 
+A collection of distinctive, reusable UI components
+that bring personality to modern web applications.
 
-### ✍️ Random Dev Quote:
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+`React` `TypeScript` `Tailwind CSS`
 
----
-[![](https://visitcount.itsvg.in/api?id=Omi-Patel&icon=2&color=0)](https://visitcount.itsvg.in)
+[Explore retroUI ↗](https://retro-ui.basecase.site)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<h3 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+Linkedin!;I'm+always+down+to+collab+:)">
-</h3>
+### Perch
+
+**Desktop productivity experience**
+
+A dynamic desktop notch featuring GitHub integrations,
+file transfers and productivity utilities.
+
+`Desktop App` `GitHub API`
+
+[Explore Perch ↗](https://getperch.basecase.site)
+
+</td>
+<td width="50%" valign="top">
+
+### Veltrix
+
+**Project management platform**
+
+A collaborative project management application
+with task boards, calendars and project tracking.
+
+`Kotlin` `Spring Boot` `React` `PostgreSQL`
+
+[Explore Veltrix ↗](https://project-management-client-eosin.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[**Explore my portfolio →**](https://ompatel.basecase.site)
+
+</div>
+
+<br/>
+
+## 03 — Engineering Toolkit
+
+### Languages
+
+![Languages](https://skillicons.dev/icons?i=java,kotlin,ts,js,c&theme=dark)
+
+### Backend Development
+
+![Backend](https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark)
+
+### Frontend Development
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite,redux&theme=dark)
+
+### Databases
+
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&theme=dark)
+
+### DevOps, Tools & Deployment
+
+![Tools](https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux,postman,vercel,netlify&theme=dark)
+
+<br/>
+
+## 04 — Professional Experience
+
+**Software Engineer — Liquify Solutions**
+
+`January 2025 – May 2026 · Internship & Full-time`
+
+- Developed enterprise applications using Java, Kotlin,
+  Spring Boot and React.
+- Designed and implemented REST APIs, business logic
+  and database integrations.
+- Worked on microservices, authentication, authorization
+  and role-based access control.
+- Contributed to document management, examination
+  and project management systems.
+- Worked with containerized applications and
+  Kubernetes-based deployments.
+
+<br/>
+
+## 05 — Engineering Interests
+
+| Area | Focus |
+| :--- | :--- |
+| Backend Engineering | REST APIs, microservices, authentication |
+| System Design | Scalability, reliability, architecture |
+| Frontend Engineering | Modern interfaces, performance, UX |
+| Developer Experience | Libraries, tooling, automation |
+| Product Engineering | SaaS, MVPs, independent products |
+
+<br/>
+
+## 06 — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Omi-Patel&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true&count_private=true" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Omi-Patel&theme=github-dark-blue&hide_border=true&background=0D1117" />
+
+<br/><br/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omi-Patel&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" />
+
+</div>
+
+<br/>
+
+## 07 — Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omi-Patel&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" />
+
+</div>
+
+<br/>
+
+## 08 — Let's Connect
+
+I'm always interested in discussing software engineering,
+product ideas, collaborations and new opportunities.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Visit_my_Portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ompatel.basecase.site)
+
+[LinkedIn](https://www.linkedin.com/in/ompatel7113/) ·
+[X / Twitter](https://x.com/om_patel07) ·
+[Instagram](https://instagram.com/omipatel_7113) ·
+[Email](mailto:omipatel7113@gmail.com)
+
+<br/>
+
+**Built with curiosity. Driven by impact.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" />
+
+</div>
